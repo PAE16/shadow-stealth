@@ -2517,6 +2517,7 @@ spur.us
 spyber.com
 squadbusters.com
 squadbustersgame.com
+stat.ripe.net
 static.cloudflareinsights.com
 statsig.com
 statsigapi.net
