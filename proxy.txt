@@ -171,6 +171,7 @@ aol.com
 api-bdc.io
 api-bdc.net
 api.alador.space
+api.beacondb.net
 api.catalog.azureml.ms
 api.epicgames.dev
 api.imem.app
